@@ -93,13 +93,13 @@
   .qr{
     border:1px solid var(--line);border-radius:20px;padding:18px;
     background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.02));
-    display:grid;grid-template-columns:152px 1fr;gap:18px;align-items:center;
+    display:grid;grid-template-columns:140px 1fr;gap:16px;align-items:center;
   }
   .qr .code{background:var(--cream);border-radius:12px;padding:10px;line-height:0}
   .qr .code img{width:100%;height:auto;display:block}
   .qr .cap{font-size:13px;color:var(--muted);margin:0}
   .qr .cap strong{display:block;color:var(--text);font-size:14px;font-weight:600;margin-bottom:4px}
-  .qr .url{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;color:var(--cyan);word-break:break-all;margin-top:8px;display:block;text-decoration:none}
+  .qr .url{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:10.5px;color:var(--cyan);overflow-wrap:anywhere;margin-top:8px;display:block;text-decoration:none;white-space:nowrap}
 
   footer{
     margin-top:26px;
@@ -165,7 +165,7 @@
   </ul>
 
   <section class="qr">
-    <div class="code"><img src="./qr.svg" alt="QR code linking to mahdy0000.github.io/links" width="132" height="132"></div>
+    <div class="code"><img src="./qr.svg" alt="QR code linking to mahdy0000.github.io/links" width="124" height="124"></div>
     <div>
       <p class="cap"><strong>Scan to share this page</strong>Point a camera at the code &mdash; it opens the same list.</p>
       <a class="url" href="https://mahdy0000.github.io/links">mahdy0000.github.io/links</a>
