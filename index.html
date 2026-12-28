@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ahmed Mahdy — Links</title>
+<meta name="description" content="Ahmed Mahdy — Mechatronics engineer, Vice Chairman IEEE BUC, founder of Pixel. All links in one place.">
+<meta name="theme-color" content="#05070D">
+<meta property="og:title" content="Ahmed Mahdy — Links">
+<meta property="og:description" content="Mechatronics engineer, Vice Chairman IEEE BUC, founder of Pixel.">
+<meta property="og:type" content="profile">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2305070D'/%3E%3Cpath d='M16 6l8 4.6v9.2L16 24.4 8 19.8v-9.2z' fill='none' stroke='%2335E0F0' stroke-width='1.6'/%3E%3Cpath d='M16 6v18.4M8 10.6l8 4.6 8-4.6' fill='none' stroke='%238B5CF6' stroke-width='1.2' opacity='.85'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#05070D;
+    --panel:rgba(255,255,255,.035);
+    --panel-hi:rgba(255,255,255,.06);
+    --line:rgba(255,255,255,.09);
+    --text:#E9EEF9;
+    --muted:#8B96AE;
+    --cyan:#35E0F0;
+    --violet:#8B5CF6;
+    --cream:#F1EFE0;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    -webkit-font-smoothing:antialiased;
+    line-height:1.45;
+    min-height:100dvh;
+    padding:calc(28px + env(safe-area-inset-top)) 20px calc(32px + env(safe-area-inset-bottom));
+    position:relative;
+    overflow-x:hidden;
+  }
+  body::before{
+    content:"";position:fixed;inset:-20% -10% auto -10%;height:70vh;pointer-events:none;z-index:0;
+    background:
+      radial-gradient(45% 55% at 22% 12%, rgba(53,224,240,.16), transparent 70%),
+      radial-gradient(45% 55% at 82% 4%, rgba(139,92,246,.20), transparent 72%);
+    filter:blur(6px);
+  }
+  body::after{
+    content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.35;
+    background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
+    background-size:44px 44px;
+    mask-image:radial-gradient(70% 60% at 50% 0%,#000 30%,transparent 85%);
+    -webkit-mask-image:radial-gradient(70% 60% at 50% 0%,#000 30%,transparent 85%);
+  }
+  main{position:relative;z-index:1;max-width:560px;margin:0 auto}
+
+  .mark{width:46px;height:46px;display:block;margin-bottom:22px}
+  .mark .edge{fill:none;stroke:url(#g1);stroke-width:1.4}
+  .mark .inner{fill:none;stroke:rgba(255,255,255,.28);stroke-width:1}
+
+  h1{
+    font-size:clamp(30px,8.5vw,40px);
+    line-height:1.02;
+    letter-spacing:-.035em;
+    font-weight:650;
+    margin:0 0 10px;
+  }
+  h1 .dot{color:var(--cyan)}
+  .tagline{margin:0 0 6px;font-size:15px;color:var(--text);opacity:.92;max-width:34ch}
+  .tagline b{font-weight:600}
+  .loc{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);
+    margin:0 0 30px;
+  }
+
+  .links{display:grid;gap:12px;margin:0 0 34px;padding:0;list-style:none}
+  .row{
+    display:grid;grid-template-columns:26px 1fr 18px;align-items:center;gap:14px;
+    padding:16px 18px;text-decoration:none;color:inherit;
+    background:linear-gradient(180deg,var(--panel-hi),var(--panel));
+    border:1px solid var(--line);border-radius:16px;
+    transition:transform .16s ease,border-color .16s ease,background .16s ease;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .row:active{transform:scale(.985);border-color:rgba(53,224,240,.45)}
+  @media (hover:hover){
+    .row:hover{border-color:rgba(53,224,240,.45);background:linear-gradient(180deg,rgba(53,224,240,.09),rgba(139,92,246,.06))}
+    .row:hover .arrow{transform:translateX(3px);color:var(--cyan)}
+  }
+  .idx{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;color:var(--muted);letter-spacing:.06em}
+  .label{display:block;font-size:16px;font-weight:600;letter-spacing:-.01em}
+  .sub{display:block;font-size:12.5px;color:var(--muted);margin-top:2px}
+  .arrow{color:var(--muted);font-size:15px;transition:transform .16s ease,color .16s ease;text-align:right}
+
+  .qr{
+    border:1px solid var(--line);border-radius:20px;padding:18px;
+    background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.02));
+    display:grid;grid-template-columns:112px 1fr;gap:16px;align-items:center;
+  }
+  .qr .code{background:var(--cream);border-radius:12px;padding:8px;line-height:0}
+  .qr .code img{width:100%;height:auto;display:block}
+  .qr .cap{font-size:13px;color:var(--muted);margin:0}
+  .qr .cap strong{display:block;color:var(--text);font-size:14px;font-weight:600;margin-bottom:4px}
+  .qr .url{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;color:var(--cyan);word-break:break-all;margin-top:8px;display:block;text-decoration:none}
+
+  footer{
+    margin-top:26px;
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;color:rgba(139,150,174,.7);
+    display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+  <svg class="mark" viewBox="0 0 48 48" aria-hidden="true">
+    <defs>
+      <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#35E0F0"/><stop offset="1" stop-color="#8B5CF6"/>
+      </linearGradient>
+    </defs>
+    <path class="edge" d="M24 4l17 9.8v20.4L24 44 7 34.2V13.8z"/>
+    <path class="inner" d="M24 4v40M7 13.8l17 9.8 17-9.8"/>
+  </svg>
+
+  <h1>Ahmed Mahdy<span class="dot">.</span></h1>
+  <p class="tagline">Mechatronics engineer, <b>Vice Chairman of IEEE BUC</b>, founder of <b>Pixel.</b></p>
+  <p class="loc">Cairo, Egypt</p>
+
+  <ul class="links">
+    <li>
+      <a class="row" href="https://mahdy.is-a.dev" rel="me">
+        <span class="idx">01</span>
+        <span><span class="label">Portfolio</span><span class="sub">Projects, builds, the full picture</span></span>
+        <span class="arrow">&rarr;</span>
+      </a>
+    </li>
+    <li>
+      <a class="row" href="https://pixel-mauve-xi.vercel.app">
+        <span class="idx">02</span>
+        <span><span class="label">Pixel.</span><span class="sub">My company &mdash; software, ERP, systems</span></span>
+        <span class="arrow">&rarr;</span>
+      </a>
+    </li>
+    <li>
+      <a class="row" href="https://mahdy0000.github.io/pixel-site">
+        <span class="idx">03</span>
+        <span><span class="label">Pixel &mdash; one page, 24 hours</span><span class="sub">Landing pages for small businesses</span></span>
+        <span class="arrow">&rarr;</span>
+      </a>
+    </li>
+    <li>
+      <a class="row" href="https://github.com/Mahdy0000">
+        <span class="idx">04</span>
+        <span><span class="label">GitHub</span><span class="sub">Mahdy0000 &mdash; code, from CUDA to kernels</span></span>
+        <span class="arrow">&rarr;</span>
+      </a>
+    </li>
+    <li>
+      <a class="row" href="https://www.linkedin.com/in/ahmed-mahdy-891330331">
+        <span class="idx">05</span>
+        <span><span class="label">LinkedIn</span><span class="sub">Work, roles, writing</span></span>
+        <span class="arrow">&rarr;</span>
+      </a>
+    </li>
+  </ul>
+
+  <section class="qr">
+    <div class="code"><img src="./qr.svg" alt="QR code linking to mahdy0000.github.io/links" width="96" height="96"></div>
+    <div>
+      <p class="cap"><strong>Scan to share this page</strong>Point a camera at the code &mdash; it opens the same list.</p>
+      <a class="url" href="https://mahdy0000.github.io/links">mahdy0000.github.io/links</a>
+    </div>
+  </section>
+
+  <footer><span>Ahmed Mahdy</span><span>Links</span></footer>
+</main>
+</body>
+</html>
