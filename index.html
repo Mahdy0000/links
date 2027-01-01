@@ -61,17 +61,16 @@
   .tag{font-family:var(--mono);font-size:8px;letter-spacing:.32em;text-transform:uppercase;color:rgba(239,230,210,.34)}
 
   /* hero */
-  .hero{padding-bottom:34px}
+  .hero{padding-bottom:30px}
   .kicker{display:block;font-family:var(--mono);font-size:8.5px;font-weight:500;letter-spacing:.36em;text-transform:uppercase;color:rgba(239,230,210,.6)}
   h1{
-    margin-top:14px;
+    margin-top:16px;
     font-family:var(--serif);font-weight:400;
-    font-size:clamp(2.75rem,12.6vw,3.5rem);
+    font-size:clamp(2.9rem,13.2vw,3.7rem);
     letter-spacing:.004em;line-height:1.0;
     color:var(--ivory-hi);
   }
-  .lead{margin-top:18px;font-size:13px;font-weight:300;line-height:1.62;color:var(--muted);max-width:33ch}
-  .meta{margin-top:14px;font-family:var(--mono);font-size:8px;letter-spacing:.26em;text-transform:uppercase;color:rgba(239,230,210,.36)}
+  h1 span{display:inline}
 
   /* section label */
   .sec{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding-bottom:12px}
@@ -101,14 +100,23 @@
 
   /* qr */
   .qr{
-    margin-top:22px;display:grid;grid-template-columns:86px 1fr;gap:16px;align-items:center;
+    margin-top:22px;width:100%;display:grid;grid-template-columns:86px 1fr;gap:16px;align-items:center;
     padding:16px;border:1px solid var(--hair-soft);background:rgba(239,230,210,.028);
+    font:inherit;color:inherit;text-align:left;appearance:none;cursor:pointer;
+    -webkit-tap-highlight-color:transparent;
+    transition:border-color .3s ease,background .3s ease,transform .2s ease;
   }
+  .qr:hover{border-color:rgba(239,230,210,.3);background:rgba(239,230,210,.05)}
+  .qr:active{transform:scale(.994)}
+  .qr:focus-visible{outline:1px solid var(--ivory);outline-offset:3px}
+  .qr .txt{display:block}
+  .qr.copied{border-color:rgba(239,230,210,.42)}
+  .qr.copied .url{color:var(--ivory-hi);border-bottom-color:rgba(239,230,210,.5)}
   .qr .tile{background:var(--ivory);padding:7px;line-height:0}
   .qr .tile img{width:100%;height:auto;display:block}
   .qr .cap{font-family:var(--mono);font-size:7.5px;letter-spacing:.3em;text-transform:uppercase;color:rgba(239,230,210,.6)}
-  .qr p{margin-top:8px;font-size:10.5px;font-weight:300;line-height:1.55;color:rgba(239,230,210,.46)}
-  .qr .url{display:inline-block;margin-top:10px;font-family:var(--mono);font-size:8.5px;letter-spacing:.02em;color:rgba(239,230,210,.72);text-decoration:none;border-bottom:1px solid rgba(239,230,210,.22);padding-bottom:2px}
+  .qr .p{display:block;margin-top:8px;font-size:10.5px;font-weight:300;line-height:1.55;color:rgba(239,230,210,.46)}
+  .qr .url{display:inline-block;margin-top:10px;transition:color .25s ease;font-family:var(--mono);font-size:8.5px;letter-spacing:.02em;color:rgba(239,230,210,.72);text-decoration:none;border-bottom:1px solid rgba(239,230,210,.22);padding-bottom:2px}
 
   /* footer */
   footer{
@@ -128,10 +136,10 @@
     body{padding-top:calc(34px + env(safe-area-inset-top))}
     main{max-width:980px;padding:0 44px;display:flex;flex-direction:column;min-height:calc(100dvh - 56px)}
     .top{margin-bottom:0}
-    .grid{flex:1;display:grid;grid-template-columns:1fr 400px;gap:76px;align-items:center;align-content:center;padding:40px 0}
+    .grid{flex:1;display:grid;grid-template-columns:1fr 372px;gap:92px;align-items:center;align-content:center;padding:44px 0}
     .hero{padding-bottom:0}
-    .hero h1{font-size:clamp(3.1rem,4.3vw,4rem)}
-    .hero .lead{font-size:14px;margin-top:22px;max-width:34ch}
+    .hero h1{font-size:clamp(3.6rem,6.1vw,5.4rem);line-height:.94;letter-spacing:.002em}
+    .hero h1 span{display:block}
     .qr{grid-template-columns:92px 1fr}
     footer{margin-top:0}
   }
@@ -154,9 +162,7 @@
   <div class="grid">
     <section class="hero">
       <span class="kicker anim d1">21 &middot; Engineering &amp; AI</span>
-      <h1 class="anim d2">Ahmed Mahdy.</h1>
-      <p class="lead anim d3">Building AI systems and hardware from scratch. Founder of Pixel.</p>
-      <p class="meta anim d4">Mechatronics &middot; BUC &middot; Class of 2028</p>
+      <h1 class="anim d2"><span>Ahmed</span> <span>Mahdy.</span></h1>
     </section>
 
     <div class="col">
@@ -208,14 +214,14 @@
         </li>
       </ul>
 
-      <section class="qr anim d7">
-        <div class="tile"><img src="./qr.svg" alt="QR code that opens this links page" width="86" height="86"></div>
-        <div>
-          <span class="cap">Scan to share</span>
-          <p>Point a camera here and it opens this same page.</p>
-          <a class="url" href="https://mahdy0000.github.io/links">mahdy0000.github.io/links</a>
-        </div>
-      </section>
+      <button class="qr anim d7" type="button" id="share" aria-label="Share this links page: opens your phone's share sheet, or copies the link">
+        <span class="tile"><img src="./qr.svg" alt="" width="86" height="86"></span>
+        <span class="txt">
+          <span class="cap">Scan or tap to share</span>
+          <span class="p">Point a camera here and it opens this same page.</span>
+          <span class="url">mahdy0000.github.io/links</span>
+        </span>
+      </button>
     </div>
   </div>
 
@@ -224,5 +230,23 @@
     <span class="live"><i class="dot" aria-hidden="true"></i>Digital hub active</span>
   </footer>
 </main>
+<script>
+(function(){
+  var b=document.getElementById('share'); if(!b) return;
+  var u=b.querySelector('.url'), label=u.textContent, url='https://mahdy0000.github.io/links', t;
+  function copied(){
+    b.classList.add('copied'); u.textContent='Link copied';
+    clearTimeout(t); t=setTimeout(function(){ b.classList.remove('copied'); u.textContent=label; },1800);
+  }
+  b.addEventListener('click', function(){
+    if (navigator.share) {
+      navigator.share({title:'Ahmed Mahdy \u2014 Links', text:'Ahmed Mahdy \u2014 links', url:url}).catch(function(){});
+      return;
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(url).then(copied, copied); }
+    else { copied(); }
+  });
+})();
+</script>
 </body>
 </html>
